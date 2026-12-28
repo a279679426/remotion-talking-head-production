@@ -1,0 +1,7 @@
+interface:
+  display_name: "Remotion 口播视频制作"
+  short_description: "按三阶段制作和质检中文真人口播 Remotion 视频"
+  brand_color: "#52E5FF"
+  default_prompt: "Use $remotion-talking-head-production to create a Chinese talking-head video from my source footage, starting with a low-resolution Studio sample."
+policy:
+  allow_implicit_invocation: true
